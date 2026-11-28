@@ -1,64 +1,34 @@
-<!-- Repo is named "rokayaprabin11-dev", so this renders on your profile. Just commit it. -->
-<!-- Icons are FontAwesome 6 served as SVG via the Iconify API. -->
+# Hi, I'm Prabin Rokaya
 
-<div align="center">
+I'm a full-stack developer from Banepa, Nepal, building mobile apps and websites for Nepali users and businesses, with bilingual English and नेपाली support where it matters. I'm an IT diploma student at Nepal Banepa Polytechnic Institute (2024–2027). I also do freelance web development and SEO for local clients.
 
-# Hi, I'm Prabin 👋
+[LinkedIn](https://www.linkedin.com/in/prabinrokaya-dev/) · [Email](mailto:rokayaprabin11@gmail.com) · [Facebook](https://www.facebook.com/prabin.rokaya.867668)
 
-### Full-stack developer from Nepal 🇳🇵 · Flutter & Django
+## Featured work
 
-Building geo-aware, bilingual apps for Nepali businesses & startups.
+- **Sampada (सम्पदा)**: A bilingual Nepal heritage discovery app covering temples, stupas, durbar squares, museums, maps, events, guides, and bookings. This is a team project; I worked on the app, database, and backend.
+  - [Mobile app](https://github.com/rokayaprabin11-dev/sampa-app) — Flutter; layered core/domain/data/presentation structure; English and Nepali localisation (ARB files); offline cache with sqflite and dio_cache_interceptor; flutter_map with marker clustering; geofencing; Firebase Auth and Cloud Messaging.
+  - [Database](https://github.com/rokayaprabin11-dev/Sampada_database) — PostgreSQL 16, PostGIS, pg_trgm, pgvector, versioned migrations V001–V003, and a Supabase setup script.
+  - [Backend](private repository) — Django 5, Django REST Framework, SimpleJWT, Celery and Redis with django-celery-beat, Cloudinary, drf-spectacular, and Docker on Railway.
+- **[Sewa Subidha Gardening](https://github.com/rokayaprabin11-dev/Sewa-subida_frontend)** — A multi-page garden-design business site with a blog, data-driven gallery and pricing, and technical SEO (sitemap, llms.txt). [Live site](https://sewa-subida-frontend.vercel.app).
+- **LK Engineering** ([live site](https://lk-engineering.vercel.app); private client repository) — Next.js 15, React 19, TypeScript, Tailwind CSS v4, MDX blog, house-design finder, and construction cost table.
+- **Other client sites:** Yeti Home Builders — construction site built with HTML/CSS/GSAP.
+- **Consultancy:** Study and work in Japan consultancy.
+- **MobiFix:** Mobile shop site built with Bootstrap.
 
-<a href="https://www.linkedin.com/in/prabinrokaya-dev/"><img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:rokayaprabin11@gmail.com"><img src="https://img.shields.io/badge/Email-21262D?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://rokayaprabin11-dev.github.io"><img src="https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.facebook.com/prabin.rokaya.867668"><img src="https://img.shields.io/badge/Facebook-21262D?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+## What I work with
 
-</div>
+| Area | Tools |
+| --- | --- |
+| Languages | Dart, Python, TypeScript, JavaScript, SQL, HTML, CSS |
+| Mobile & frontend | Flutter, React, Next.js, Tailwind CSS, GSAP, Bootstrap |
+| Backend | Django, Django REST Framework, Celery, JWT auth |
+| Data | PostgreSQL, PostGIS, pgvector, Redis, SQLite, Supabase, Firebase (Auth, Firestore, Cloud Messaging) |
+| Deploy & tools | Docker, Vercel, Railway, Cloudinary, Git, Figma |
+| SEO & analytics | technical SEO, Google Analytics, Semrush |
 
-## <img src="https://api.iconify.design/fa6-solid:user.svg?color=%2358a6ff&height=22" height="22" alt="" />&nbsp; Who am I?
+## Certifications
 
-- <img src="https://api.iconify.design/fa6-solid:graduation-cap.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; IT student at **Nepal Banepa Polytechnic Institute** (2024–2027), building real products alongside my studies.
-- <img src="https://api.iconify.design/fa6-solid:laptop-code.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; **Full-stack web & mobile, end-to-end** — Flutter on mobile, Django on the backend.
-- <img src="https://api.iconify.design/fa6-solid:landmark.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; I build **bilingual (EN/नेपाली), geo-aware** products for Nepal, and help local businesses grow with **SEO**.
+[Google Analytics](https://www.hackerrank.com/certificates/iframe/01f93343f2f7) · [Semrush SEO](https://skillshop.credential.net/13b8ebd4-bc36-4ff7-964c-4fba00f21bb9#acc.6I2NVwPg) · [HackerRank](https://static.semrush.com/academy/certificates/96c77d4791/prabin-rokaya_25.pdf)
 
-## <img src="https://api.iconify.design/fa6-solid:person-digging.svg?color=%2358a6ff&height=22" height="22" alt="" />&nbsp; What I'm currently working on
-
-- <img src="https://api.iconify.design/fa6-solid:landmark.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; **Sampada (सम्पदा)** — a Nepal heritage discovery app: Flutter (Clean Architecture) + Django REST with PostGIS geospatial & bilingual search, built end-to-end.
-- <img src="https://api.iconify.design/fa6-solid:globe.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; **Freelance web + SEO** for local clients.
-- <img src="https://api.iconify.design/fa6-solid:seedling.svg?color=%2358a6ff&height=17" height="17" alt="" />&nbsp; Going deeper on **Clean Architecture & system design**.
-
-## <img src="https://api.iconify.design/fa6-solid:screwdriver-wrench.svg?color=%2358a6ff&height=22" height="22" alt="" />&nbsp; What tools do I use?
-
-**Languages & Frameworks** &nbsp;
-![Dart](https://img.shields.io/badge/Dart-21262D?style=flat-square&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-21262D?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-21262D?style=flat-square&logo=css3&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-21262D?style=flat-square&logo=flutter&logoColor=white)
-![Django](https://img.shields.io/badge/Django-21262D?style=flat-square&logo=django&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django_REST-21262D?style=flat-square&logo=django&logoColor=white)
-
-**Backend & Data** &nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-21262D?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-21262D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-21262D?style=flat-square&logo=celery&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-21262D?style=flat-square&logo=firebase&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-21262D?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-21262D?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-21262D?style=flat-square&logo=vercel&logoColor=white)
-
-**Tools & Growth** &nbsp;
-![Git](https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-21262D?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-21262D?style=flat-square&logo=figma&logoColor=white)
-![Semrush](https://img.shields.io/badge/Semrush-21262D?style=flat-square&logo=semrush&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-21262D?style=flat-square&logo=googleanalytics&logoColor=white)
-
-**Certificate** &nbsp;
-![Google Analytics](https://img.shields.io/badge/Google%20Analytics-Certified-blue)
-![SEMrush](https://img.shields.io/badge/SEO-SEMrush-green)
-![HackerRank](https://img.shields.io/badge/Coding-HackerRank-success)
+I'm currently going deeper on system design and Clean Architecture, and open to freelance web and SEO work in the Kathmandu Valley.
